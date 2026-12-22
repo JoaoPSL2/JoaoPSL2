@@ -41,9 +41,16 @@
 
 ## 🚀 Sobre mim
 
-- 💼 **Hoje:** Assistente de Dados, automatizando a geração de relatórios e a atualização de planilhas com Python e Google Apps Script.
 - 🎓 **Formação:** Bacharelado em Sistemas de Informação na Faculdade Impacta (em andamento), transferido da UNIP.
 - 💡 **Interesses:** automação de processos, bancos de dados, APIs, ferramentas no-code/low-code e UX/UI.
+
+## 🧠 O que eu faço
+
+- **Análise de dados:** comparativos entre períodos, distribuição por status, desempenho por empreendimento e tempo entre etapas de um processo (SLA).
+- **Cruzamento e auditoria de bases:** comparo fontes diferentes, encontro divergências, duplicidades e campos vazios, e documento as regras usadas.
+- **Relatórios para decisão:** transformo bases em relatórios em HTML, PDF e Excel, com indicadores, narrativa e metodologia.
+- **Automação de ponta a ponta:** coleta em sistemas web, tratamento, validação, carga, agendamento e alertas de falha.
+- **Integração de ferramentas:** Excel, Google Sheets, SharePoint, e-mail e sistemas web, com Python e Apps Script.
 
 ## 📂 Projetos
 
@@ -52,15 +59,6 @@ Os códigos são privados por envolverem dados internos de empresa.
 - **Central de automações** (em equipe): coletas agendadas em sistemas web, com painel de acompanhamento, alertas e carga em Google Sheets. *Python, Playwright, Apps Script, PowerShell*
 - **Relatório de SLA:** apuração a partir de backups diários, com conferência dos dados e envio por e-mail. *Apps Script, Python*
 - **Fluxo de recebimento:** coleta em lotes, tratamento dos dados e backup diário. *Python, pandas, Playwright*
-
-## 💼 Experiência
-
-**Assistente de Dados** · atual
-- Automação de relatórios: extração de sistemas web, validação dos dados e carga em Google Sheets.
-
-**Atacadão** · Assistente Administrativo (Aprendiz) · mai/2023 – out/2024
-- Análise de relatórios de vendas e dados financeiros no Excel.
-- Conferência e lançamento de notas fiscais e gestão de documentos.
 
 ## 📊 Commits e atividade
 
