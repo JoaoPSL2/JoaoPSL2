@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-silva-lopes-84a901349/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8+PGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiAzLjMgMCA0LjMgMi4xIDQuMyA1LjJWMjFoLTR2LTYuMmMwLTEuNS0uMy0yLjgtMS45LTIuOC0xLjcgMC0yLjEgMS4yLTIuMSAyLjhWMjFoLTR6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn">
   </a>&nbsp;
-  <a href="mailto:joaopslopes2@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=joaopslopes2@gmail.com" title="joaopslopes2@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
