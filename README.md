@@ -67,7 +67,7 @@ Os códigos são privados por envolverem dados internos de empresa.
 A maior parte dos meus commits está em repositórios privados. O gráfico mostra a atividade, sem expor o código.
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoaoPSL2&theme=github-dark-blue&locale=pt_BR" alt="Sequência de contribuições">
+  <img src="https://streak-stats.demolab.com?user=JoaoPSL2&theme=github-dark-blue&locale=pt_BR&hide_border=true" alt="Sequência de contribuições">
 </p>
 
 <p align="center">
