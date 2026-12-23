@@ -21,6 +21,7 @@
   <a href="https://github.com/JoaoPSL2"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"></a>&nbsp;
   <a href="https://github.com/JoaoPSL2"><img src="icons/appsscript.svg" width="48" height="48" alt="Google Apps Script" title="Google Apps Script"></a>&nbsp;
   <a href="https://github.com/JoaoPSL2"><img src="icons/excel.svg" width="48" height="48" alt="Excel" title="Excel"></a>&nbsp;
+  <a href="https://github.com/JoaoPSL2"><img src="icons/powerbi.svg" width="48" height="48" alt="Power BI" title="Power BI"></a>&nbsp;
   <a href="https://github.com/JoaoPSL2"><img src="icons/claude.svg" width="48" height="48" alt="IA com Claude" title="IA com Claude"></a>
 </p>
 
@@ -33,11 +34,12 @@
   <a href="https://github.com/JoaoPSL2"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub"></a>
 </p>
 
-- **Automação e dados:** Playwright, pandas, openpyxl, Google Sheets
+- **Dados e BI:** Power BI, SQL, pandas, openpyxl, Excel, Google Sheets
+- **Automação:** Playwright, Google Apps Script, PowerShell, SharePoint
 - **Inteligência artificial:** desenvolvimento assistido por IA com Claude e Claude Code
 - **Qualidade:** testes automatizados com unittest e pytest
 
-**Também estudo:** Flask, n8n, APIs e Figma.
+**Também estudo:** Supabase, Flask, n8n, APIs e Figma.
 
 ## 🚀 Sobre mim
 
@@ -48,7 +50,7 @@
 
 - **Análise de dados:** comparativos entre períodos, distribuição por status, desempenho por empreendimento e tempo entre etapas de um processo (SLA).
 - **Cruzamento e auditoria de bases:** comparo fontes diferentes, encontro divergências, duplicidades e campos vazios, e documento as regras usadas.
-- **Relatórios para decisão:** transformo bases em relatórios em HTML, PDF e Excel, com indicadores, narrativa e metodologia.
+- **Relatórios para decisão:** transformo bases em relatórios em Power BI, HTML, PDF e Excel, com indicadores, narrativa e metodologia.
 - **Automação de ponta a ponta:** coleta em sistemas web, tratamento, validação, carga, agendamento e alertas de falha.
 - **Integração de ferramentas:** Excel, Google Sheets, SharePoint, e-mail e sistemas web, com Python e Apps Script.
 
